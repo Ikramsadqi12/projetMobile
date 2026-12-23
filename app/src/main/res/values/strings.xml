@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Defis</string>
+    <string name="app_subtitle">Plateforme sportive universitaire</string>
+
+    <!-- Auth F1 & F2 -->
+    <string name="login_title">Connexion</string>
+    <string name="login_subtitle">Accédez à vos défis sportifs universitaires</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_create_account">Créer un compte</string>
+
+    <string name="register_title">Inscription</string>
+    <string name="register_subtitle">Créez votre compte sécurisé</string>
+    <string name="hint_last_name">Nom</string>
+    <string name="hint_first_name">Prénom</string>
+    <string name="hint_institution">Établissement</string>
+    <string name="hint_major">Filière</string>
+    <string name="hint_role">Rôle</string>
+    <string name="hint_confirm_password">Confirmer le mot de passe</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="btn_already_account">Déjà inscrit ? Se connecter</string>
+
+    <!-- Home F3 -->
+    <string name="home_quick_actions">Accès rapides</string>
+    <string name="home_recent_challenges">Défis récents</string>
+    <string name="action_view_challenges">Voir les défis</string>
+    <string name="action_create_challenge">Créer un défi</string>
+    <string name="action_ranking">Classement</string>
+    <string name="action_profile">Profil</string>
+    <string name="action_admin_users">Gestion des utilisateurs</string>
+    <string name="action_review_results">Vérifier résultats</string>
+    <string name="action_notifications">Notifications</string>
+
+    <!-- Challenges F4, F5, F6 -->
+    <string name="challenges_title">Défis sportifs</string>
+    <string name="hint_search_challenge">Rechercher un défi, sport ou lieu…</string>
+    <string name="challenge_detail_title">Détails du défi</string>
+    <string name="btn_join_challenge">Rejoindre le défi</string>
+    <string name="btn_leave_challenge">Quitter le défi</string>
+    <string name="btn_view_participants">Voir les participants</string>
+    <string name="btn_submit_result">Soumettre un résultat</string>
+    <string name="btn_edit_challenge">Modifier</string>
+    <string name="btn_challenge_ranking">Classement du défi</string>
+    <string name="btn_review_results">Vérifier les résultats</string>
+    <string name="btn_report_challenge">Signaler</string>
+
+    <string name="challenge_form_create_title">Créer un défi</string>
+    <string name="challenge_form_edit_title">Modifier le défi</string>
+    <string name="hint_challenge_title">Titre du défi</string>
+    <string name="hint_challenge_desc">Description</string>
+    <string name="hint_sport">Sport</string>
+    <string name="hint_objective">Objectif mesurable (ex : 5 km, 50 pompes)</string>
+    <string name="hint_unit">Unité (ex : km, min, pts, reps)</string>
+    <string name="hint_ranking_rule">Règle de classement</string>
+    <string name="hint_start_date">Date de début (AAAA-MM-JJ)</string>
+    <string name="hint_end_date">Date de fin (AAAA-MM-JJ)</string>
+    <string name="hint_location">Lieu</string>
+    <string name="hint_max_participants">Nombre maximal de participants</string>
+    <string name="hint_rules">Règles du défi</string>
+    <string name="btn_save_draft">Enregistrer (Brouillon)</string>
+    <string name="btn_save_publish">Enregistrer / Publier</string>
+    <string name="btn_cancel_challenge">Annuler le défi</string>
+    <string name="btn_finish_challenge">Clôturer le défi</string>
+    <string name="btn_delete_challenge">Supprimer le défi</string>
+
+    <string name="participants_title">Gestion des participants</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="btn_reject">Refuser</string>
+
+    <!-- Results F7 & F8 -->
+    <string name="submit_result_title">Soumettre un résultat</string>
+    <string name="hint_score">Score réalisé</string>
+    <string name="hint_proof_link">Lien de preuve (facultatif)</string>
+    <string name="hint_result_comment">Commentaire (facultatif)</string>
+    <string name="btn_pick_photo">Choisir une photo (facultatif)</string>
+    <string name="btn_send_result">Envoyer</string>
+
+    <string name="results_review_title">Vérification des résultats</string>
+    <string name="btn_validate_result">Accepter</string>
+    <string name="btn_reject_result">Rejeter</string>
+    <string name="btn_view_ranking">Voir le classement</string>
+
+    <!-- Ranking F9 -->
+    <string name="ranking_title">Classement</string>
+    <string name="ranking_general_subtitle">Classement général (résultats validés)</string>
+
+    <!-- Profile F10 -->
+    <string name="profile_title">Profil et historique</string>
+    <string name="btn_save_profile">Mettre à jour le profil</string>
+    <string name="btn_logout">Se déconnecter</string>
+
+    <!-- Notifications F11 -->
+    <string name="notifications_title">Notifications</string>
+    <string name="btn_mark_all_read">Tout marquer comme lu</string>
+
+    <!-- Admin F12 -->
+    <string name="admin_title">Administration</string>
+    <string name="tab_users">Utilisateurs</string>
+    <string name="tab_moderation">Défis</string>
+    <string name="tab_reports_stats">Signalements &amp; Stats</string>
+
+    <!-- Generic -->
+    <string name="error_access_denied">Accès refusé : votre rôle ne permet pas d\'accéder à cette fonctionnalité.</string>
+    <string name="error_account_suspended">Votre compte est suspendu. Contactez un responsable.</string>
+</resources>

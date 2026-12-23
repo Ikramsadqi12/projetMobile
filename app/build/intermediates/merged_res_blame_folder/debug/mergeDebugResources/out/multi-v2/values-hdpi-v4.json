@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.campus.defissportifs.app-mergeDebugResources-34:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\SAIDA\\.gradle\\caches\\9.6.0\\transforms\\394f9ca0e422d85bd6fa7135eaae37a1\\transformed\\appcompat-1.8.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

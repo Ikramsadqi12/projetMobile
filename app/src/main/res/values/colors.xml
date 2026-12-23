@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0F2942</color>
+    <color name="primary_dark">#091B2E</color>
+    <color name="primary_light">#1E4368</color>
+    <color name="secondary">#00897B</color>
+    <color name="secondary_light">#E0F2F1</color>
+    <color name="accent">#F59E0B</color>
+    <color name="accent_light">#FEF3C7</color>
+
+    <color name="background">#F4F6F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EEF2F6</color>
+    <color name="outline">#D1D9E6</color>
+
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <color name="status_success">#15803D</color>
+    <color name="status_success_bg">#DCFCE7</color>
+    <color name="status_warning">#B45309</color>
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_danger">#B91C1C</color>
+    <color name="status_danger_bg">#FEE2E2</color>
+    <color name="status_info">#1D4ED8</color>
+    <color name="status_info_bg">#DBEAFE</color>
+    <color name="status_neutral">#4B5563</color>
+    <color name="status_neutral_bg">#E5E7EB</color>
+
+    <color name="gold">#D97706</color>
+    <color name="gold_bg">#FEF3C7</color>
+    <color name="silver">#475569</color>
+    <color name="silver_bg">#E2E8F0</color>
+    <color name="bronze">#9A3412</color>
+    <color name="bronze_bg">#FFEDD5</color>
+
+    <!-- Couleurs thématiques par rôle -->
+    <color name="role_student_primary">#1565C0</color>
+    <color name="role_student_dark">#0D47A1</color>
+    <color name="role_student_light">#1E88E5</color>
+    <color name="role_student_bg">#E3F2FD</color>
+
+    <color name="role_organizer_primary">#00796B</color>
+    <color name="role_organizer_dark">#004D40</color>
+    <color name="role_organizer_light">#009688</color>
+    <color name="role_organizer_bg">#E0F2F1</color>
+
+    <color name="role_manager_primary">#D97706</color>
+    <color name="role_manager_dark">#B45309</color>
+    <color name="role_manager_light">#F59E0B</color>
+    <color name="role_manager_bg">#FEF3C7</color>
+
+    <color name="role_admin_primary">#5B21B6</color>
+    <color name="role_admin_dark">#4C1D95</color>
+    <color name="role_admin_light">#7C3AED</color>
+    <color name="role_admin_bg">#EDE9FE</color>
+</resources>

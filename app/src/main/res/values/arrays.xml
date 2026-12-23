@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sports_options">
+        <item>Tous les sports</item>
+        <item>Course à pied</item>
+        <item>Football</item>
+        <item>Basketball</item>
+        <item>Natation</item>
+        <item>Cyclisme</item>
+        <item>Musculation / Fitness</item>
+        <item>Tennis</item>
+        <item>Volleyball</item>
+        <item>Badminton</item>
+    </string-array>
+
+    <string-array name="sports_form_options">
+        <item>Course à pied</item>
+        <item>Football</item>
+        <item>Basketball</item>
+        <item>Natation</item>
+        <item>Cyclisme</item>
+        <item>Musculation / Fitness</item>
+        <item>Tennis</item>
+        <item>Volleyball</item>
+        <item>Badminton</item>
+    </string-array>
+
+    <string-array name="challenge_status_filters">
+        <item>Tous les statuts</item>
+        <item>Publié</item>
+        <item>Brouillon</item>
+        <item>Terminé</item>
+        <item>Annulé</item>
+    </string-array>
+
+    <string-array name="ranking_rules">
+        <item>Score le plus élevé gagne</item>
+        <item>Temps / Score le plus bas gagne</item>
+    </string-array>
+
+    <string-array name="roles_labels">
+        <item>Étudiant</item>
+        <item>Organisateur</item>
+        <item>Gestionnaire de résultats</item>
+        <item>Responsable</item>
+    </string-array>
+</resources>

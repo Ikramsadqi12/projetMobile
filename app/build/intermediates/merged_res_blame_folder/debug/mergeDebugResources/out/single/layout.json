@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/item_notification.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_profile.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/item_participant.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/item_participant.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_home.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_participants.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_participants.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/item_history_row.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/item_history_row.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_admin_users.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_admin_users.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/item_admin_challenge.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/item_admin_challenge.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/item_admin_report.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/item_admin_report.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_challenge_form.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_challenge_form.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/item_admin_user.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/item_admin_user.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/dialog_reject_reason.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/dialog_reject_reason.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/item_ranking_row.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/item_ranking_row.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_submit_result.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_submit_result.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_login.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/item_result_submission.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/item_result_submission.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_notifications.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_notifications.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_challenge_detail.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_challenge_detail.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/dialog_report.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/dialog_report.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_challenge_list.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_challenge_list.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/item_challenge_card.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/item_challenge_card.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_results_review.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_results_review.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_ranking.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_ranking.xml"
+    },
+    {
+        "merged": "com.campus.defissportifs.app-mergeDebugResources-35:/layout/activity_register.xml",
+        "source": "com.campus.defissportifs.app-main-38:/layout/activity_register.xml"
+    }
+]

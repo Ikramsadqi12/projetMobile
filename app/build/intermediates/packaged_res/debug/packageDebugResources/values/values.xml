@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="challenge_status_filters">
+        <item>Tous les statuts</item>
+        <item>Publié</item>
+        <item>Brouillon</item>
+        <item>Terminé</item>
+        <item>Annulé</item>
+    </string-array>
+    <string-array name="ranking_rules">
+        <item>Score le plus élevé gagne</item>
+        <item>Temps / Score le plus bas gagne</item>
+    </string-array>
+    <string-array name="roles_labels">
+        <item>Étudiant</item>
+        <item>Organisateur</item>
+        <item>Gestionnaire de résultats</item>
+        <item>Responsable</item>
+    </string-array>
+    <string-array name="sports_form_options">
+        <item>Course à pied</item>
+        <item>Football</item>
+        <item>Basketball</item>
+        <item>Natation</item>
+        <item>Cyclisme</item>
+        <item>Musculation / Fitness</item>
+        <item>Tennis</item>
+        <item>Volleyball</item>
+        <item>Badminton</item>
+    </string-array>
+    <string-array name="sports_options">
+        <item>Tous les sports</item>
+        <item>Course à pied</item>
+        <item>Football</item>
+        <item>Basketball</item>
+        <item>Natation</item>
+        <item>Cyclisme</item>
+        <item>Musculation / Fitness</item>
+        <item>Tennis</item>
+        <item>Volleyball</item>
+        <item>Badminton</item>
+    </string-array>
+    <color name="accent">#F59E0B</color>
+    <color name="accent_light">#FEF3C7</color>
+    <color name="background">#F4F6F9</color>
+    <color name="bronze">#9A3412</color>
+    <color name="bronze_bg">#FFEDD5</color>
+    <color name="gold">#D97706</color>
+    <color name="gold_bg">#FEF3C7</color>
+    <color name="outline">#D1D9E6</color>
+    <color name="primary">#0F2942</color>
+    <color name="primary_dark">#091B2E</color>
+    <color name="primary_light">#1E4368</color>
+    <color name="role_admin_bg">#EDE9FE</color>
+    <color name="role_admin_dark">#4C1D95</color>
+    <color name="role_admin_light">#7C3AED</color>
+    <color name="role_admin_primary">#5B21B6</color>
+    <color name="role_manager_bg">#FEF3C7</color>
+    <color name="role_manager_dark">#B45309</color>
+    <color name="role_manager_light">#F59E0B</color>
+    <color name="role_manager_primary">#D97706</color>
+    <color name="role_organizer_bg">#E0F2F1</color>
+    <color name="role_organizer_dark">#004D40</color>
+    <color name="role_organizer_light">#009688</color>
+    <color name="role_organizer_primary">#00796B</color>
+    <color name="role_student_bg">#E3F2FD</color>
+    <color name="role_student_dark">#0D47A1</color>
+    <color name="role_student_light">#1E88E5</color>
+    <color name="role_student_primary">#1565C0</color>
+    <color name="secondary">#00897B</color>
+    <color name="secondary_light">#E0F2F1</color>
+    <color name="silver">#475569</color>
+    <color name="silver_bg">#E2E8F0</color>
+    <color name="status_danger">#B91C1C</color>
+    <color name="status_danger_bg">#FEE2E2</color>
+    <color name="status_info">#1D4ED8</color>
+    <color name="status_info_bg">#DBEAFE</color>
+    <color name="status_neutral">#4B5563</color>
+    <color name="status_neutral_bg">#E5E7EB</color>
+    <color name="status_success">#15803D</color>
+    <color name="status_success_bg">#DCFCE7</color>
+    <color name="status_warning">#B45309</color>
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EEF2F6</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <string name="action_admin_users">Gestion des utilisateurs</string>
+    <string name="action_create_challenge">Créer un défi</string>
+    <string name="action_notifications">Notifications</string>
+    <string name="action_profile">Profil</string>
+    <string name="action_ranking">Classement</string>
+    <string name="action_review_results">Vérifier résultats</string>
+    <string name="action_view_challenges">Voir les défis</string>
+    <string name="admin_title">Administration</string>
+    <string name="app_name">Defis</string>
+    <string name="app_subtitle">Plateforme sportive universitaire</string>
+    <string name="btn_already_account">Déjà inscrit ? Se connecter</string>
+    <string name="btn_cancel_challenge">Annuler le défi</string>
+    <string name="btn_challenge_ranking">Classement du défi</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="btn_create_account">Créer un compte</string>
+    <string name="btn_delete_challenge">Supprimer le défi</string>
+    <string name="btn_edit_challenge">Modifier</string>
+    <string name="btn_finish_challenge">Clôturer le défi</string>
+    <string name="btn_join_challenge">Rejoindre le défi</string>
+    <string name="btn_leave_challenge">Quitter le défi</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_logout">Se déconnecter</string>
+    <string name="btn_mark_all_read">Tout marquer comme lu</string>
+    <string name="btn_pick_photo">Choisir une photo (facultatif)</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="btn_reject">Refuser</string>
+    <string name="btn_reject_result">Rejeter</string>
+    <string name="btn_report_challenge">Signaler</string>
+    <string name="btn_review_results">Vérifier les résultats</string>
+    <string name="btn_save_draft">Enregistrer (Brouillon)</string>
+    <string name="btn_save_profile">Mettre à jour le profil</string>
+    <string name="btn_save_publish">Enregistrer / Publier</string>
+    <string name="btn_send_result">Envoyer</string>
+    <string name="btn_submit_result">Soumettre un résultat</string>
+    <string name="btn_validate_result">Accepter</string>
+    <string name="btn_view_participants">Voir les participants</string>
+    <string name="btn_view_ranking">Voir le classement</string>
+    <string name="challenge_detail_title">Détails du défi</string>
+    <string name="challenge_form_create_title">Créer un défi</string>
+    <string name="challenge_form_edit_title">Modifier le défi</string>
+    <string name="challenges_title">Défis sportifs</string>
+    <string name="error_access_denied">Accès refusé : votre rôle ne permet pas d\'accéder à cette fonctionnalité.</string>
+    <string name="error_account_suspended">Votre compte est suspendu. Contactez un responsable.</string>
+    <string name="hint_challenge_desc">Description</string>
+    <string name="hint_challenge_title">Titre du défi</string>
+    <string name="hint_confirm_password">Confirmer le mot de passe</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_end_date">Date de fin (AAAA-MM-JJ)</string>
+    <string name="hint_first_name">Prénom</string>
+    <string name="hint_institution">Établissement</string>
+    <string name="hint_last_name">Nom</string>
+    <string name="hint_location">Lieu</string>
+    <string name="hint_major">Filière</string>
+    <string name="hint_max_participants">Nombre maximal de participants</string>
+    <string name="hint_objective">Objectif mesurable (ex : 5 km, 50 pompes)</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="hint_proof_link">Lien de preuve (facultatif)</string>
+    <string name="hint_ranking_rule">Règle de classement</string>
+    <string name="hint_result_comment">Commentaire (facultatif)</string>
+    <string name="hint_role">Rôle</string>
+    <string name="hint_rules">Règles du défi</string>
+    <string name="hint_score">Score réalisé</string>
+    <string name="hint_search_challenge">Rechercher un défi, sport ou lieu…</string>
+    <string name="hint_sport">Sport</string>
+    <string name="hint_start_date">Date de début (AAAA-MM-JJ)</string>
+    <string name="hint_unit">Unité (ex : km, min, pts, reps)</string>
+    <string name="home_quick_actions">Accès rapides</string>
+    <string name="home_recent_challenges">Défis récents</string>
+    <string name="login_subtitle">Accédez à vos défis sportifs universitaires</string>
+    <string name="login_title">Connexion</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="participants_title">Gestion des participants</string>
+    <string name="profile_title">Profil et historique</string>
+    <string name="ranking_general_subtitle">Classement général (résultats validés)</string>
+    <string name="ranking_title">Classement</string>
+    <string name="register_subtitle">Créez votre compte sécurisé</string>
+    <string name="register_title">Inscription</string>
+    <string name="results_review_title">Vérification des résultats</string>
+    <string name="submit_result_title">Soumettre un résultat</string>
+    <string name="tab_moderation">Défis</string>
+    <string name="tab_reports_stats">Signalements &amp; Stats</string>
+    <string name="tab_users">Utilisateurs</string>
+    <style name="Theme.DefisSportifs" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/text_on_primary</item>
+        <item name="colorSecondaryContainer">@color/secondary_light</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+    <style name="Widget.Defis.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="Widget.Defis.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Widget.Defis.Button.Secondary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/secondary</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Widget.Defis.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/outline</item>
+    </style>
+    <style name="Widget.Defis.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/primary</item>
+    </style>
+</resources>
